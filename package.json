@@ -1,0 +1,18 @@
+{
+  "name": "examforge-ai",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "frontend",
+    "backend",
+    "worker",
+    "shared"
+  ],
+  "scripts": {
+    "dev:frontend": "npm --workspace frontend run dev",
+    "dev:backend": "npm --workspace backend run dev",
+    "dev:worker": "npm --workspace worker run dev",
+    "build": "npm run build --workspaces",
+    "lint": "npm run lint --workspace frontend"
+  }
+}
